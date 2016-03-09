@@ -1,5 +1,4 @@
-1. go to command prompt
-    type nslookup and locate a .ddns.uark.edu name
+1. go to command prompt, then type nslookup and locate a .ddns.uark.edu name
 2. go to printer properties
     click add a printer
     click add printer via TCP/IP
